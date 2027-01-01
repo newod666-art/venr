@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Venr Tweaks</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Kufam:wght@600;800&display=swap">
+<style>
+:root{--bg:#0c0c0e;--up:#17181c;--rule:#2a2b31;--ink:#f7f5ef;--mute:#abadb6;--gold:#ffb938}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Kufam,"IBM Plex Sans Arabic",sans-serif;font-weight:800;line-height:1.3;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,44px)}h3{font-size:21px;font-weight:600}
+p{margin:0;max-width:60ch;color:var(--mute);text-wrap:pretty}
+a{color:inherit}img{display:block;max-width:100%;height:auto}
+.in{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:10px 26px;border-radius:12px;font:600 18px/1.3 "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--gold);color:#16110a}
+.btn:hover{background:#ffc75c}.btn.quiet{background:#ffffff14;color:var(--ink)}.btn.quiet:hover{background:#ffffff22}
+.btn svg{width:22px;height:22px;flex:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.shot{border-radius:16px;border:1px solid #ffffff1f;background:#0d0e10;width:100%}
+svg{display:block}.line{fill:none;stroke-linejoin:round;stroke-linecap:round}
+[dir=ltr] .flip{transform:scaleX(-1)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+.top{position:sticky;top:0;z-index:9;background:var(--bg)}
+.top .in{display:flex;align-items:center;gap:26px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;font:800 21px/1 Kufam,sans-serif;text-decoration:none;direction:ltr}
+.brand svg{width:34px;color:var(--gold)}
+.top nav{display:flex;gap:22px;margin-inline-start:auto;font-size:16px;color:var(--mute)}.top nav a{text-decoration:none;padding-block:10px}.top nav a:hover{color:var(--ink)}
+#lang{min-height:44px;padding:6px 14px;border-radius:10px;border:1px solid var(--rule);background:none;color:var(--ink);font:500 15px/1 "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+@media(max-width:860px){.top nav{display:none}#lang{margin-inline-start:auto}}
+</style>
+<header class="top"><div class="in">
+<a class="brand" href="#top"><svg viewBox="0 0 64 40" aria-hidden="true"><path class="line" d="M2 9H17L32 36L47 9H62" stroke="currentColor" stroke-width="6"/></svg>Venr Tweaks</a>
+<nav aria-label="أقسام الصفحة"><a href="#does" data-en="What it does">وش يسوي</a><a href="#comp">Competitive</a><a href="#install" data-en="Install">التركيب</a><a href="#faq" data-en="Questions">أسئلة</a></nav>
+<button id="lang" type="button" lang="en">English</button>
+</div></header>
+
+<style>
+.hero{position:relative;overflow:clip}
+.hero .wide{position:absolute;top:0;inset-inline-end:calc((100% - 1280px)/2);width:1900px;height:640px;overflow:visible}
+.hero .slim{display:none}
+.hero .in{position:relative;min-height:600px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:150px 60px}
+.hero .say{width:min(660px,56%)}
+.hero h1{font-size:clamp(31px,4.1vw,52px);line-height:1.32}
+.hero p{font-size:19px;margin-top:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero small{display:block;font-size:15px;color:var(--mute);margin-top:16px}
+.v{stroke-dasharray:1;animation:draw 1.5s cubic-bezier(.3,.7,.2,1) both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(max-width:860px){.hero .wide{display:none}.hero .slim{display:block;width:100%}.hero .in{min-height:0;padding-block:36px 10px}.hero .say{width:100%}.hero .btn{flex:1 1 240px}}
+</style>
+<main id="top">
+<section class="hero">
+<svg class="wide flip" viewBox="0 0 1900 640" aria-hidden="true"><path class="line" d="M2610 100.7L2593.7 102.0L2580.0 101.9L2566.0 111.7L2554.5 47.3L2540.0 42.5L2523.4 99.4L2513.1 55.2L2503.5 108.2L2494.2 103.5L2478.5 98.8L2465.5 103.1L2454.2 90.5L2438.6 106.5L2427.7 112.3L2412.6 94.0L2400.5 94.0L2391.4 92.5L2378.6 104.6L2369.0 95.6L2357.7 60.6L2341.1 111.1L2330.1 68.2L2314.8 100.7L2302.2 96.7L2292.1 111.2L2279.7 107.6L2263.0 106.8L2247.0 104.6L2231.3 111.6L2214.4 107.8L2199.3 106.9L2189.6 53.6L2178.6 105.2L2166.0 102.5L2152.4 109.6L2142.1 94.7L2131.1 96.5L2114.6 91.5L2098.7 104.0L2088.8 43.0L2077.8 107.9L2062.3 107.0L2051.8 112.3L2040.9 93.8L2027.0 92.3L2016.3 62.4L2003.8 65.0L1991.8 110.8L1979.9 90.8L1965.6 100.2L1955.4 69.4L1939.2 91.2L1930.0 102.6L1915.2 90.4L1905.5 96.6L1889.4 97.3L1874.1 105.6L1859.6 93.4L1847.3 93.6L1833.7 104.9L1820.1 112.0L1806.0 93.2L1791.2 96.6L1777.6 94.2L1767.8 113.2L1754.0 108.5L1739.5 99.4L1723.2 113.7L1711.8 109.1L1701.3 98.4L1688.8 106.2L1674.5 103.8L1659.1 93.2L1647.0 106.5L1636.8 94.2L1621.1 91.5L1609.9 103.3L1598.6 104.2L1584.6 106.5L1569.0 103.3L1559.3 45.5L1549.9 100.5L1538.4 113.5L1528.2 113.3L1512.6 110.6L1503.2 103.4L1489.2 94.9L1472.6 109.2L1459.8 113.7L1447.0 109.7L1435.8 97.5L1422.6 96.1L1410.4 92.6L1400.7 96.9L1390.6 99.2L1374.4 100.5L1358.4 91.7L1345.7 109.1L1330.9 98.8L1316.2 92.7L1299.5 101.3L1284.2 92.5L1268.5 112.0L1255.9 95.8L1243.0 47.3L1233.4 109.8L1221.7 110.6L1211.4 96.9L1195.8 91.6L1182.9 111.9L1172.0 107.1L1157.2 101.6L1141.6 106.6L1129.5 92.7L1118.8 91.1L1105.6 109.2L1092.3 99.7L1083.0 101.8L1070.8 100.7L1057.8 112.4L1044.5 91.4L1028.2 102.8L1018.1 94.7L1002.0 106.4L991.4 92.1L981.3 113.4L970.7 97.7L959.1 99.3L949.2 111.0L936.1 109.3L922.8 105.1L910.5 110.2L899.8 98.9L886.6 99.5L870.8 96.5L855.4 106.5L843.8 108.8L826.9 110.8L816.0 107.8L806.1 104.0L790.9 58.7L776.4 64.3L762.0 91.1L752.0 96.1L739.0 109.5L729.3 68.9L715.9 100.5L705.7 109.1L690.0 92.1L680.2 43.4L667.5 106.2L654.7 103.8L640.9 50.3L625.3 103.2L610.4 109.3L600.0 113.6L583.9 97.3L568.1 104.4L560 104" stroke="#6d6f79" stroke-width="6.1"/><path class="line" d="M682 179L340 606L-2 179" stroke="#ffb938" stroke-opacity="0.06" stroke-width="3.1"/><path class="line" d="M652 160L340 572L28 160" stroke="#ffb938" stroke-opacity="0.13" stroke-width="3.1"/><path class="line" d="M621 141L340 538L59 141" stroke="#ffb938" stroke-opacity="0.20" stroke-width="3.1"/><path class="line" d="M591 123L340 504L89 123" stroke="#ffb938" stroke-opacity="0.27" stroke-width="3.1"/><path class="line v" pathLength="1" d="M560 104L340 470L120 104H-900" stroke="#ffb938" stroke-width="11"/></svg>
+<div class="in"><div class="say">
+<h1 data-en="More Fortnite FPS, tuned to the parts you own">فريمات أكثر بفورت نايت، على قد قطع جهازك</h1>
+<p data-en="Venr Tweaks reads your CPU, graphics card, RAM and monitor, then shows the tweaks that suit them and why. One click turns them on, one click puts everything back.">برنامج Venr Tweaks يقرأ معالجك وكرتك ورامك وشاشتك، ويطلع لك التويكات اللي تناسبها وليش تناسبها. بضغطة تشتغل، وبضغطة يرجع كل شي مثل ما كان.</p>
+<div class="acts"><a class="btn dl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="line" d="M12 3v12m-5-5 5 5 5-5M4 20h16" stroke="currentColor" stroke-width="2.4"/></svg><span data-en="Download for Windows">حمّل البرنامج</span></a></div>
+<small data-en="Version 1.5.0, 3.3 MB, Windows 10 and 11. You need a code to get in.">النسخة 1.5.0، حجمها 3.3 ميجا، لويندوز 10 و11. تحتاج كود عشان تدخل.</small>
+</div></div>
+<svg class="slim flip" viewBox="0 0 400 190" aria-hidden="true"><path class="line" d="M410 44.3L401.7 45.3L393.7 46.6L387.1 45.7L379.3 47.3L372.7 56.8L366.3 57.6L359.9 49.2L354.1 48.6L347.7 50.0L340.6 44.1L333.0 47.3L324.0 22.2L316.0 52.3L310.9 52.6L305.6 45.4L298.4 44.5L291.1 49.0L282.8 22.5L274.7 17.1L269.1 55.4L262.1 57.0L253.3 50.6L245.8 53.9L238.2 53.9L230.3 57.6L224.4 29.7L220 52" stroke="#6d6f79" stroke-width="3.9"/><path class="line" d="M249 70L140 182L31 70" stroke="#ffb938" stroke-opacity="0.20" stroke-width="2.0"/><path class="line" d="M234 61L140 166L46 61" stroke="#ffb938" stroke-opacity="0.27" stroke-width="2.0"/><path class="line v" pathLength="1" d="M220 52L140 150L60 52H-20" stroke="#ffb938" stroke-width="7"/></svg>
+</section>
+
+<style>
+.see{padding-bottom:clamp(60px,8vw,110px)}
+.see figure{margin:0}.see figcaption{font-size:15px;color:var(--mute);margin-top:14px}
+</style>
+<section class="see"><div class="in"><figure>
+<picture><source media="(max-width:700px)" srcset="home-ar-m.webp" data-pic="home" data-m="-m"><img class="shot" src="home-ar.webp" data-pic="home" width="1600" height="1000" alt="الشاشة الرئيسية لبرنامج Venr Tweaks"></picture>
+<figcaption data-en="A real picture of the program, on a sample PC.">صورة حقيقية من البرنامج، على جهاز مثال.</figcaption>
+</figure></div></section>
+
+<style>
+.does{background:var(--up);padding-block:clamp(60px,8vw,110px)}
+.does .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.does p{margin-top:16px}
+.does dl{margin:28px 0 0;display:grid;gap:0}
+.does dl div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding-block:13px;border-top:1px solid var(--rule)}
+.does dt{font-weight:600}.does dd{margin:0;color:var(--mute);font-size:16px;line-height:1.6}
+@media(max-width:960px){.does .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.does dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="does" id="does"><div class="in"><div>
+<h2 data-en="70 tweaks, each one tells you why">70 تويك، وكل واحد يقول لك ليش</h2>
+<p data-en="What doesn’t suit your parts stays out of the recommended list, and the cost of each tweak is written before you turn it on.">اللي ما يناسب قطعك ما يدخل بالموصى به، وثمن كل تويك مكتوب لك قبل ما تفعّله.</p>
+<dl>
+<div><dt data-en="Fortnite">فورت نايت</dt><dd data-en="Performance mode, Reflex, no VSync. Your sensitivity and keybinds are left alone.">وضع الأداء وReflex وبدون VSync. حساسيتك وأزرارك ما نلمسها.</dd></div>
+<div><dt data-en="Delay and aim">الديلاي والإيم</dt><dd data-en="Mouse acceleration off, and USB ports that don’t fall asleep.">الماوس بدون تسارع، ومنافذ USB ما تنام.</dd></div>
+<div><dt data-en="FPS and stability">الفريمات والثبات</dt><dd data-en="A power plan and card settings for playing, not for saving power.">خطة طاقة وإعدادات كرت للعب، مو لتوفير الكهرب.</dd></div>
+<div><dt data-en="Match mode">وضع المباراة</dt><dd data-en="Closes the heavy programs you pick, opens Fortnite, and brings them back after.">يقفل البرامج الثقيلة اللي تختارها ويفتح فورت نايت، وبعدها يرجّعها.</dd></div>
+<div><dt data-en="FPS test">قياس الفريمات</dt><dd data-en="Measures before and after, so you see the real difference on your PC.">يقيس قبل وبعد، فتشوف الفرق الحقيقي بجهازك.</dd></div>
+</dl></div>
+<img class="shot" src="tweaks-ar.webp" data-pic="tweaks" width="1600" height="1000" loading="lazy" alt="صفحة التويكات داخل البرنامج">
+</div></section>
+
+<style>
+.comp{background:var(--gold);color:#16110a;padding-block:clamp(60px,8vw,110px) clamp(50px,6vw,90px);overflow:clip}
+.comp p{color:#4a3510}
+.comp .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 60px;align-items:end}
+.comp h2{font-size:clamp(38px,7vw,84px);line-height:1.1;direction:ltr;text-align:start}
+[dir=rtl] .comp h2{text-align:right}
+.comp .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px}
+.comp .three svg{width:100%;height:auto;overflow:visible}
+.comp .three article{padding-inline-end:28px}
+.comp h3{font-size:30px;font-weight:800;margin-top:6px}
+.comp .three p{font-size:16px;line-height:1.65;margin-top:6px}
+.comp .pro{margin-top:34px;font-weight:600;color:#16110a}
+@media(max-width:760px){.comp .head,.comp .three{grid-template-columns:minmax(0,1fr)}.comp .three article{display:grid;grid-template-columns:110px minmax(0,1fr);gap:0 18px;padding:18px 0;border-top:2px solid #16110a22}.comp .three svg{grid-row:1/3;align-self:start}.comp h3{margin:0;font-size:24px}.comp .three{margin-top:22px}}
+</style>
+<section class="comp" id="comp"><div class="in">
+<div class="head"><h2>Competitive</h2>
+<p data-en="Turns off parts of Windows you don’t need while playing. Three levels, and every one shows its price before you start it.">يقفل أشياء من ويندوز ما تحتاجها وأنت تلعب. ثلاث مستويات، وكل مستوى مكتوب ثمنه قبل ما تشغّله.</p></div>
+<div class="three">
+<article><svg viewBox="0 0 380 200" aria-hidden="true"><path class="line" d="M0 20H140L190 74L240 20H380" stroke="#16110a" stroke-width="12"/></svg><h3 data-en="Strong">قوي</h3><p data-en="Every program waits for the game. The price: fewer notifications.">كل البرامج تنتظر اللعبة. الثمن: إشعارات أقل.</p></article>
+<article><svg viewBox="0 0 380 200" aria-hidden="true"><path class="line" d="M0 20H118L190 128L262 20H380" stroke="#16110a" stroke-width="12"/></svg><h3 data-en="Stronger">أقوى</h3><p data-en="Heavy services off and updates paused. The price: slower Windows search, a plainer look and late updates.">خدمات ثقيلة توقف والتحديثات تنتظر. الثمن: بحث ويندوز أبطأ، وشكل أبسط، وتحديثات متأخرة.</p></article>
+<article><svg viewBox="0 0 380 200" aria-hidden="true"><path class="line" d="M0 20H92L190 186L288 20H380" stroke="#16110a" stroke-width="12"/></svg><h3 data-en="Maximum">أقصى</h3><p data-en="For tournaments. The price: Windows memory integrity goes off, which lowers your PC’s protection, and the picture can be less sharp.">للبطولات. الثمن: تنقفل سلامة الذاكرة بويندوز وتقل حماية جهازك، والصورة ممكن تصير أقل وضوح.</p></article>
+</div>
+<p class="pro" data-en="Competitive opens with a Pro code. A standard code opens everything else.">قسم Competitive يفتح بكود Pro. الكود العادي يفتح باقي البرنامج.</p>
+</div></section>
+
+<style>
+.back{padding-block:clamp(60px,8vw,110px)}
+.back .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
+.back p{margin-top:16px}.back ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.back li{display:flex;gap:12px;align-items:flex-start}.back li svg{width:24px;height:24px;flex:none;margin-top:3px;color:var(--gold)}
+@media(max-width:960px){.back .in{grid-template-columns:minmax(0,1fr)}.back img{order:2}}
+</style>
+<section class="back"><div class="in">
+<img class="shot" src="fortnite-ar.webp" data-pic="fortnite" width="1600" height="1000" loading="lazy" alt="صفحة إعدادات فورت نايت داخل البرنامج">
+<div><h2 data-en="Everything can go back">كل شي له رجعة</h2>
+<p data-en="The program writes down the old value before it changes anything, so undo returns your own settings and not guesses.">البرنامج يكتب القيمة القديمة قبل ما يغيّر أي شي، فالتراجع يرجّع إعداداتك أنت مو إعدادات مخمّنة.</p>
+<ul id="safe"></ul></div>
+</div></section>
+
+<style>
+.inst{background:var(--up);padding-block:clamp(60px,8vw,110px)}
+.inst ol{margin:36px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px;counter-reset:s}
+.inst li{counter-increment:s;border-top:4px solid var(--gold);padding-top:16px}
+.inst li::before{content:counter(s);font:800 46px/1 Kufam,sans-serif;color:var(--gold);display:block;margin-bottom:10px}
+.inst li p{font-size:16px;line-height:1.7;margin-top:8px}
+.warn{margin-top:40px;padding:22px 24px;border-radius:14px;background:#2b5bd7;color:#fff}.warn b{font:600 20px/1.5 Kufam,sans-serif}.warn p{color:#e6ecff;margin-top:4px;max-width:78ch}
+@media(max-width:960px){.inst ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.inst ol{grid-template-columns:minmax(0,1fr);gap:26px}}
+</style>
+<section class="inst" id="install"><div class="in">
+<h2 data-en="Running it in a minute">تشغيله بدقيقة</h2>
+<ol>
+<li><h3 data-en="Download the file">حمّل الملف</h3><p data-en="On your PC, not your phone. One file, nothing to install.">من الكمبيوتر، مو الجوال. ملف واحد وما يحتاج تثبيت.</p></li>
+<li><h3 data-en="Open it">افتحه</h3><p data-en="Windows asks for permission, because changing system settings needs it. Press Yes.">ويندوز بيطلب صلاحية، لأن تغيير إعدادات النظام يحتاجها. اضغط «نعم».</p></li>
+<li><h3 data-en="Type your code">اكتب كودك</h3><p data-en="It ties to the first PC you use it on, so start on the one you play on.">يرتبط بأول جهاز تستخدمه عليه، فابدأ من جهاز اللعب.</p></li>
+<li><h3 data-en="Press “Tune my PC”">اضغط «اضبط جهازي»</h3><p data-en="Look over the list first and untick anything you don’t want.">راجع القائمة أول، وشيل الصح عن أي شي ما تبيه.</p></li>
+</ol>
+<div class="warn"><b data-en="Saw a blue “Windows protected your PC” screen?">طلعت لك شاشة زرقا ⁦“Windows protected your PC”⁩؟</b><p data-en="Windows shows it for new programs without a paid signing certificate, and ours doesn’t have one yet. If you downloaded the file from this page, press More info, then Run anyway. If it came from anywhere else, delete it.">ويندوز يطلعها لأي برنامج جديد ما عليه شهادة توقيع مدفوعة، وبرنامجنا ما عليه شهادة للحين. لو حمّلت الملف من هذي الصفحة، اضغط More info وبعدها Run anyway. ولو جاك من أي مكان ثاني، احذفه.</p></div>
+</div></section>
+
+<style>
+.faq{padding-block:clamp(60px,8vw,110px)}
+.faq .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(28px,5vw,80px)}
+.faq details{border-top:1px solid var(--rule)}.faq details:last-child{border-bottom:1px solid var(--rule)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding-block:12px;font-weight:600;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:11px;height:11px;flex:none;border:solid var(--gold);border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg);margin-inline-end:6px;transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(3px) rotate(225deg)}
+.faq details p{padding-bottom:20px}
+@media(max-width:860px){.faq .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="faq" id="faq"><div class="in"><h2 data-en="Before you download">قبل ما تحمّل</h2><div id="qs"></div></div></section>
+
+<style>
+.end{background:var(--gold);color:#16110a;padding-block:clamp(50px,7vw,90px)}
+.end .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px 60px}
+.end p{color:#4a3510;margin-top:8px}.end .btn{background:#16110a;color:#fff}.end .btn:hover{background:#33270f}.end .btn.quiet{background:#16110a1a;color:#16110a}.end .acts{margin:0}
+footer{padding-block:34px 44px}footer .in{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center}
+footer a{padding-block:8px;text-underline-offset:5px}
+</style>
+<section class="end"><div class="in"><div><h2 data-en="Download Venr Tweaks">حمّل Venr Tweaks</h2><p data-en="Reading this on your phone? Copy the link and open it on your PC.">فاتح الصفحة من جوالك؟ انسخ الرابط وافتحه بالكمبيوتر.</p></div>
+<div class="acts"><a class="btn dl" target="_blank" rel="noopener" data-en="Download for Windows">حمّل البرنامج</a><button class="btn quiet" id="copy" type="button">انسخ رابط التحميل</button></div></div></section>
+</main>
+<footer><div class="in"><a class="brand" href="#top"><svg viewBox="0 0 64 40" aria-hidden="true"><path class="line" d="M2 9H17L32 36L47 9H62" stroke="currentColor" stroke-width="6"/></svg>Venr Tweaks</a>
+<a href="https://www.tiktok.com/@venrtweaksss" target="_blank" rel="noopener" data-en="TikTok">تيك توك</a><a href="https://x.com/VenrTweaks" target="_blank" rel="noopener" data-en="X">إكس</a></div></footer>
+
+<script>
+{
+/* A new release: change these two lines and the version line under the first button. */
+const FILE="11nipUGFKiH0XGSPis1DZcWMQEq-ZJS3X";
+const DL=`https://drive.usercontent.google.com/download?id=${FILE}&export=download&confirm=t`;
+
+const safe=[
+["ما يلمس Windows Defender ولا جدار الحماية ولا Secure Boot ولا TPM.","Leaves Windows Defender, the firewall, Secure Boot and TPM alone."],
+["من فورت نايت يغيّر ملف الإعدادات بس، وما يدخل على اللعبة وهي شغّالة.","In Fortnite it only changes the settings file and never reaches into the running game."],
+["فيه زر يسوي لك نقطة استعادة ويندوز قبل ما تبدأ.","One button makes a Windows restore point before you start."]];
+const qs=[
+["من وين أجيب كود؟","Where do I get a code?","كلمنا على تيك توك ⁦@venrtweaksss⁩ أو على إكس ⁦@VenrTweaks⁩.","Message us on TikTok @venrtweaksss or on X @VenrTweaks."],
+["أقدر أعطي كودي لخويي؟","Can I give my code to a friend?","لا. الكود يرتبط بجهازك وبالويندوز اللي عليه من أول مرة. لو غيّرت جهازك أو فرمتت، كلمنا.","No. A code ties to your PC and its Windows the first time you use it. If you change PC or reinstall Windows, message us."],
+["يشتغل على اللابتوب وعلى كروت AMD؟","Does it work on laptops and AMD cards?","إيه. يعرف إن جهازك لابتوب ويبعد التويكات اللي ترفع حرارته، وتويكات NVIDIA ما تطلع موصى بها إلا لو كرتك NVIDIA.","Yes. It knows a laptop and leaves out tweaks that would heat it up, and NVIDIA tweaks are only recommended when you have an NVIDIA card."]];
+
+const $=s=>document.querySelectorAll(s),row=(ar,en,tag)=>{const e=document.createElement(tag);e.textContent=ar;e.dataset.en=en;return e};
+for(const[a,e]of safe){const li=document.createElement('li');li.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path class="line" d="M4 12.5 9.5 18 20 6.5" stroke="currentColor" stroke-width="3"/></svg>';li.append(row(a,e,'span'));document.getElementById('safe').append(li)}
+for(const[a,e,x,y]of qs){const d=document.createElement('details');d.append(row(a,e,'summary'),row(x,y,'p'));document.getElementById('qs').append(d)}
+document.querySelector('.faq details').open=true;
+for(const a of $('.dl'))a.href=DL;
+
+for(const e of $('[data-en]'))e.dataset.ar=e.textContent;
+const btn=document.getElementById('lang'),copy=document.getElementById('copy');
+const words={ar:["انسخ رابط التحميل","انتسخ الرابط","ما انتسخ. اضغط مطوّل على زر التحميل وانسخه"],en:["Copy the download link","Link copied","Couldn’t copy. Press and hold the download button to copy it"]};
+let L='ar';
+const show=l=>{L=l;const r=document.documentElement;r.lang=l;r.dir=l==='ar'?'rtl':'ltr';
+  for(const e of $('[data-en]'))e.textContent=e.dataset[l];
+  for(const e of $('[data-pic]')){const f=`${e.dataset.pic}-${l}${e.dataset.m||''}.webp`;e.tagName==='IMG'?e.src=f:e.srcset=f}
+  btn.textContent=l==='ar'?'English':'العربية';btn.lang=l==='ar'?'en':'ar';copy.textContent=words[l][0]};
+btn.onclick=()=>{show(L==='ar'?'en':'ar');try{localStorage.setItem('venr-lang',L)}catch{}};
+copy.onclick=async()=>{let ok=1;try{await navigator.clipboard.writeText(DL)}catch{ok=2}copy.textContent=words[L][ok];setTimeout(()=>copy.textContent=words[L][0],4000)};
+let first='ar';try{first=localStorage.getItem('venr-lang')||'ar'}catch{}
+if(location.hash==='#en')first='en';
+if(first==='en')show('en');
+}
+</script>
+</body></html>
